@@ -1,5 +1,7 @@
 Welcome to the CST wiki!
 
+$$\langle\bigcircle^L||\bigcircle^*||\bigcircle^R\rangle$$
+
 Constructive Space Theory (CST) is Carl's (@carlRCastro) math project.
 
 CST is a general constructive theory that is also a foundational theory of spatial form.
