@@ -1,6 +1,6 @@
 Welcome to the CST wiki!
 
-$$\langle\bigcircle^L||\bigcircle^*||\bigcircle^R\rangle$$
+$\langle\bigcircle^L||\bigcircle^*||\bigcircle^R\rangle$
 
 Constructive Space Theory (CST) is Carl's (@carlRCastro) math project.
 
