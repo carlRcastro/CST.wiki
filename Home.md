@@ -14,6 +14,6 @@ These basic forms of space and their defining characteristics are _modal_, and a
 
 As a foundational theory of spatial form, basic modal forms of space provide a theoretical _substructure_ on which not only constructive forms, but also _basic relational forms of space_ such as the spatial forms of spatial extension and separation and the spatial forms of identity and distinction can be described.  
 
-Basic modal forms of space have dynamic aspects, expressed by generative and relational _dynamic forms_, that can be used to describe a dynamic of generation and assembly of constructive forms, and of recursive construction.
+Basic modal forms of space have _dynamic aspects_, expressed by _generative_ and _relational_ _dynamic forms_, that play  a role in basic relational forms of space, and that can be used to describe a dynamic of generation and assembly of constructive forms, and of recursive construction.
 
 Further, basic modal forms of space in constructive forms can be _typed_ and _designated_ to indicate their actual use in recursive construction, and to construct spatial objects of a type.  
